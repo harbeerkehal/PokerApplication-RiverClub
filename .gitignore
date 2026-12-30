@@ -1,0 +1,16 @@
+node_modules/
+.wrangler/
+standalone/assets/
+standalone/local.json
+standalone/release.json
+standalone/account.json
+.env
+.env.*
+.dev.vars*
+*.pem
+*.log
+*.sqlite*
+*.db
+coverage/
+.DS_Store
+Thumbs.db

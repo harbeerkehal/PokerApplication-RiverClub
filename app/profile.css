@@ -1,0 +1,281 @@
+.player-avatar {
+  width: 36px;
+  height: 36px;
+  display: block;
+  flex: none;
+}
+.avatar-button {
+  border-radius: 50%;
+  flex: none;
+}
+.avatar-button:hover {
+  transform: rotate(-7deg) scale(1.09);
+}
+.plate {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  padding-inline: 8px;
+}
+.plate .player-avatar {
+  width: 32px;
+  height: 32px;
+}
+.plate:has(.dealer) {
+  padding-right: 12px;
+}
+.person > .player-avatar,
+.design-link .player-avatar {
+  width: 28px;
+  height: 28px;
+}
+.person > .player-avatar + div {
+  margin-right: auto;
+}
+.groups b .player-avatar {
+  display: inline-block;
+  vertical-align: middle;
+  margin-right: 5px;
+  width: 23px;
+  height: 23px;
+}
+.avatar-preview {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 7px;
+  margin: 5px auto 15px;
+}
+.avatar-preview .player-avatar {
+  width: clamp(88px, 16vh, 140px);
+  height: auto;
+  filter: drop-shadow(0 3px 0 #392b1c33);
+}
+.avatar-preview button {
+  font-size: 0.94rem;
+  color: var(--green);
+}
+.avatar-editor fieldset {
+  margin: 13px 0;
+  padding: 0;
+  border: none;
+  min-width: 0;
+}
+.avatar-editor legend {
+  font-weight: 750;
+  padding: 0 0 6px;
+}
+.avatar-editor fieldset div {
+  display: grid;
+  grid-template-columns: repeat(6, 1fr);
+  gap: 5px;
+}
+.avatar-editor fieldset button {
+  display: grid;
+  place-items: center;
+  padding: 4px;
+  font-weight: 650;
+  border: 2px solid transparent;
+  border-radius: 9px;
+  font-size: 0.93rem;
+  min-width: 0;
+}
+.avatar-editor fieldset button:hover {
+  background: #cfac7630;
+}
+.avatar-editor fieldset button[aria-pressed='true'] {
+  border-color: var(--green);
+  background: #33926417;
+}
+.avatar-editor fieldset svg.player-avatar {
+  width: min(100%, 54px);
+  height: auto;
+}
+.avatar-editor fieldset:nth-of-type(2) div {
+  grid-template-columns: repeat(8, 1fr);
+  gap: 2px;
+}
+.avatar-editor fieldset:nth-of-type(2) button {
+  padding: 3px;
+  border-radius: 50%;
+}
+.avatar-editor fieldset span {
+  display: grid;
+  place-items: center;
+  width: 100%;
+  aspect-ratio: 1;
+  border-radius: 50%;
+  color: white;
+  box-shadow: inset 0 0 0 1px #231f2130;
+}
+.avatar-editor fieldset span svg {
+  filter: drop-shadow(0 1px 1px #231f21);
+}
+.avatar-editor fieldset:last-of-type div {
+  grid-template-columns: repeat(3, 1fr);
+}
+.avatar-editor fieldset:last-of-type button {
+  border-color: #927b5866;
+  min-height: 38px;
+}
+.avatar-editor fieldset:last-of-type button[aria-pressed='true'] {
+  border-color: var(--green);
+}
+.avatar-editor .full {
+  margin-top: 4px;
+}
+.share-actions {
+  margin-left: auto;
+  flex-wrap: wrap;
+}
+.share-panel {
+  display: grid;
+  gap: 12px;
+  justify-items: start;
+  margin: 14px 0;
+  padding: 14px;
+  border: 1px solid #927b5880;
+  background: #d89a1d0c;
+  border-radius: 8px;
+}
+.share-panel .row {
+  width: 100%;
+  font-size: 0.95rem;
+}
+.share-panel .between {
+  flex-wrap: wrap;
+}
+.sheet .share-panel p {
+  margin: 0;
+  font-size: 0.95rem;
+}
+.share-panel a {
+  color: var(--green);
+  text-decoration: underline;
+}
+.share-panel input {
+  min-width: 0;
+  flex: 1;
+  width: 100%;
+  font-size: 0.9rem;
+}
+.shared-view {
+  max-width: 620px;
+  width: 92%;
+  margin: auto;
+  padding-bottom: 50px;
+}
+.shared-view header {
+  border-bottom: 4px double currentColor;
+  min-height: 84px;
+}
+.shared-view section {
+  margin-top: 30px;
+}
+.shared-view p {
+  line-height: 1.45;
+  margin: 12px 0 20px;
+}
+.shared-view .replay-seats {
+  max-height: none;
+}
+@media (max-width: 900px) {
+  .plate {
+    gap: 4px;
+    padding-inline: 5px;
+  }
+  .plate .player-avatar {
+    width: 25px;
+    height: 25px;
+  }
+  .lobby nav .text span {
+    display: none;
+  }
+  .lobby nav .text svg {
+    display: block;
+    width: 21px;
+    height: 21px;
+  }
+}
+@media (max-width: 740px) {
+  .plate .player-avatar {
+    width: 22px;
+    height: 22px;
+  }
+  .plate:has(.dealer) {
+    padding-right: 8px;
+  }
+  .plate .dealer {
+    top: -10px;
+    right: -10px;
+  }
+  .plate .name b {
+    max-width: 52px;
+  }
+  .person > .player-avatar {
+    display: none;
+  }
+  .lobby nav {
+    gap: 8px;
+  }
+  .lobby .player-avatar {
+    width: 31px;
+    height: 31px;
+  }
+  .lobby .handle {
+    max-width: 18vw;
+  }
+}
+@media (max-width: 475px) {
+  .lobby .brand {
+    font-size: 1.04rem;
+  }
+  .lobby nav .icon {
+    padding: 3px;
+  }
+  .lobby nav {
+    gap: 6px;
+  }
+  .lobby .outline {
+    padding-inline: 8px;
+  }
+  .lobby .handle {
+    max-width: 13vw;
+  }
+  .plate {
+    gap: 2px;
+    padding-inline: 3px;
+  }
+  .plate .name {
+    font-size: 0.71rem;
+  }
+  .plate .name b {
+    max-width: 46px;
+  }
+  .plate .player-avatar {
+    width: 20px;
+    height: 20px;
+  }
+  .avatar-editor fieldset button {
+    padding: 2px;
+    font-size: 0.85rem;
+  }
+  .shared-view h2 {
+    font-size: 1.55rem;
+  }
+}
+@media (max-width: 365px) {
+  .lobby .brand img {
+    display: none;
+  }
+  .lobby nav {
+    gap: 4px;
+  }
+  .avatar-editor fieldset div {
+    gap: 2px;
+  }
+  .share-panel {
+    padding: 9px;
+  }
+}

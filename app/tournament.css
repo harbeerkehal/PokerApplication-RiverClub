@@ -1,0 +1,256 @@
+.tournament-config {
+  margin-top: 12px;
+  border-block: 1px solid #92826c66;
+  padding: 11px 0;
+}
+.fields .tournament-config {
+  margin-top: 0;
+}
+.tournament-config .toggle svg {
+  color: var(--green);
+}
+.tournament-config .toggle {
+  gap: 7px;
+}
+.schedule {
+  display: grid;
+  grid-template-columns: 1fr 1.12fr 1fr;
+  gap: 9px;
+  margin-top: 12px;
+}
+.schedule label {
+  font-size: 0.8rem;
+  min-width: 0;
+}
+.schedule input,
+.schedule select {
+  padding: 9px 7px;
+}
+.schedule .select svg {
+  right: 5px;
+}
+.fold-setting {
+  margin-bottom: 14px;
+}
+.caption .tourney-badge {
+  position: static;
+  gap: 4px;
+  color: var(--green);
+  font-weight: 800;
+}
+.caption .tourney-badge:hover {
+  text-decoration: underline;
+}
+.final-banner,
+.champion,
+.level-box {
+  border: 1px solid #ae884b;
+  border-radius: 7px;
+  background: #bc8b2919;
+}
+.final-banner,
+.champion {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  justify-content: center;
+  padding: 9px;
+  font-weight: 800;
+}
+.champion {
+  flex-direction: column;
+  padding: 16px;
+  font-weight: 500;
+}
+.champion svg,
+.final-banner svg {
+  color: #c68a20;
+}
+.champion svg {
+  width: 36px;
+  height: 36px;
+}
+.champion b {
+  font: 1.5rem var(--serif);
+  text-align: center;
+  overflow-wrap: anywhere;
+}
+.level-box {
+  padding: 12px;
+  line-height: 1.45;
+}
+.level-box b {
+  font: 1.3rem var(--serif);
+}
+.placing {
+  display: grid;
+  grid-template-columns: 32px 1fr auto;
+  gap: 8px;
+  align-items: center;
+  padding: 12px 0;
+  border-bottom: 1px solid #937c5b55;
+  overflow-wrap: anywhere;
+}
+.placing b,
+.coach-numbers,
+.review-toggle {
+  color: var(--green);
+}
+.placing strong {
+  font-size: 0.88rem;
+}
+.review-toggle {
+  margin: 12px 0;
+}
+.coaching .card {
+  font-size: 0.82rem;
+}
+.coaching section {
+  padding: 12px 0;
+  border-top: 1px solid #937c5b55;
+}
+.coaching section .cards {
+  margin-top: 9px;
+}
+.coaching section:first-of-type {
+  margin-top: 12px;
+}
+.coaching section p {
+  font-size: 0.94rem;
+  margin: 5px 0 0;
+  line-height: 1.4;
+}
+.coach-numbers {
+  font-weight: 700;
+  margin-top: 8px;
+  font-size: 0.89rem;
+}
+.reactions {
+  position: relative;
+  z-index: 18;
+}
+.emoji-list {
+  position: absolute;
+  top: calc(100% + 4px);
+  right: -70px;
+  padding: 8px;
+  border: var(--line);
+  background: var(--paper);
+  border-radius: 10px;
+  display: grid;
+  grid-template-columns: repeat(4, 44px);
+  box-shadow: 0 4px 16px #0004;
+}
+.emoji-list button {
+  font-size: 1.34rem;
+  border-radius: 5px;
+  height: 41px;
+}
+.emoji-list button:hover {
+  background: #93816532;
+  transform: scale(1.13);
+}
+.reaction-bubble {
+  position: absolute;
+  right: -22px;
+  top: -40px;
+  display: grid;
+  place-items: center;
+  font-size: 1.55rem;
+  line-height: 1.55;
+  min-width: 43px;
+  background: var(--paper);
+  border: 2px solid #252019;
+  border-radius: 18px 18px 18px 3px;
+  box-shadow: 0 3px 6px #0004;
+  z-index: 5;
+  animation: pop-reaction 0.25s ease-out;
+}
+.seat:has(.reaction-bubble) {
+  z-index: 6;
+}
+@keyframes pop-reaction {
+  from {
+    transform: translateY(14px) scale(0.6);
+    opacity: 0;
+  }
+  to {
+    transform: none;
+    opacity: 1;
+  }
+}
+.controls > .row {
+  flex-wrap: wrap;
+  justify-content: center;
+}
+@media (max-width: 1130px) {
+  .desktop-tool {
+    display: none;
+  }
+  .room nav {
+    gap: 0;
+  }
+}
+@media (max-width: 880px) {
+  .tourney-badge span {
+    display: none;
+  }
+  .room nav .icon {
+    padding: 6px;
+  }
+  .roomcode {
+    padding-inline: 8px;
+  }
+}
+@media (max-width: 740px) {
+  .caption:has(.tourney-badge) {
+    flex-wrap: wrap;
+    gap: 5px;
+  }
+  .caption .tourney-badge {
+    font-size: 0.76rem;
+  }
+  .room nav .icon {
+    padding: 5px;
+  }
+  .reaction-bubble {
+    right: -9px;
+    top: -32px;
+    min-width: 32px;
+    font-size: 1.18rem;
+  }
+  .controls > .row {
+    gap: 9px;
+  }
+  .schedule label {
+    font-size: 0.74rem;
+  }
+  .schedule .select svg {
+    display: none;
+  }
+  .schedule input,
+  .schedule select {
+    font-size: 0.95rem;
+  }
+  .controls > .row > .btn {
+    padding-inline: 10px;
+  }
+}
+@media (max-width: 420px) {
+  .caption:has(.tourney-badge) button svg {
+    display: none;
+  }
+  .caption:has(.tourney-badge) {
+    font-size: 0.74rem;
+  }
+  .room nav {
+    font-size: 0.8rem;
+  }
+  .room nav .icon {
+    padding: 4px;
+  }
+  .room nav .icon svg {
+    width: 1.08em;
+    height: 1.08em;
+  }
+}

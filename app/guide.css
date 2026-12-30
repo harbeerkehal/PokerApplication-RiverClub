@@ -1,0 +1,443 @@
+/* Table reference and practice */
+.live-hand {
+  display: flex;
+  justify-content: center;
+  align-items: baseline;
+  gap: 10px;
+  margin: -18px auto 6px;
+  max-width: 100%;
+  line-height: 1.3;
+  text-align: center;
+}
+.live-hand span {
+  font-size: 0.83rem;
+  font-weight: 700;
+  white-space: nowrap;
+}
+.live-hand b {
+  font: 400 1.14rem/1.25 var(--serif);
+  color: var(--green);
+}
+.move-hint {
+  font-size: 0.92rem;
+  text-align: center;
+  margin: 0 auto 7px;
+  line-height: 1.25;
+}
+.game:has(.live-hand) .stage {
+  padding-bottom: 78px;
+}
+.game:has(.live-hand) .controls {
+  min-height: 54px;
+}
+.learn-start,
+.worked-bet {
+  border-left: 3px solid var(--green);
+  background: #54957417;
+  padding: 11px 13px;
+  margin-bottom: 16px;
+}
+.learn-start {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+.learn-start small {
+  display: block;
+  margin-top: 2px;
+  font-size: 0.86rem;
+}
+.learn-start button,
+.rules .text {
+  color: var(--green);
+  font-size: 0.95rem;
+}
+.rules .back-practice {
+  margin-bottom: 12px;
+}
+dialog:has(.rules) {
+  width: min(550px, 94vw);
+}
+.rules .tool-tabs {
+  margin: 0 0 8px;
+}
+.lesson {
+  max-height: min(60svh, 570px);
+  overflow: auto;
+  scrollbar-width: thin;
+  padding: 0 9px 10px 2px;
+  overscroll-behavior: contain;
+}
+.lesson h3 {
+  margin: 17px 0 7px;
+  font-size: 1.23rem;
+}
+.lesson p,
+.lesson dd,
+.lesson li {
+  line-height: 1.38;
+  font-size: 0.98rem;
+}
+.sheet .lesson p {
+  margin: 6px 0 12px;
+}
+.streets {
+  padding: 0;
+  list-style: none;
+  counter-reset: street;
+}
+.streets li {
+  position: relative;
+  padding: 0 0 12px 34px;
+  counter-increment: street;
+}
+.streets li:before {
+  content: counter(street);
+  position: absolute;
+  top: 0;
+  left: 0;
+  font: 400 0.95rem/24px var(--serif);
+  text-align: center;
+  width: 24px;
+  border-radius: 50%;
+  color: var(--paper);
+  background: var(--green);
+}
+.streets li b {
+  display: block;
+  color: var(--green);
+}
+.lesson dl > div {
+  padding: 9px 0;
+  border-top: 1px solid #927b5860;
+  display: grid;
+  grid-template-columns: 65px 1fr;
+  gap: 6px;
+}
+.lesson dt {
+  font-weight: 800;
+  color: var(--green);
+}
+.lesson dd {
+  margin: 0;
+}
+.term-search {
+  position: sticky;
+  top: 0;
+  background: var(--paper);
+  z-index: 1;
+  padding: 5px 0;
+}
+.term-search svg {
+  position: absolute;
+  left: 12px;
+  top: 17px;
+  color: var(--green);
+}
+.term-search input {
+  padding-left: 42px;
+  margin: 0;
+}
+.lesson details {
+  border-bottom: 1px solid #927b5860;
+}
+.lesson summary {
+  padding: 10px 0;
+  cursor: pointer;
+  font-weight: 700;
+}
+.lesson summary:hover {
+  color: var(--green);
+}
+.rankings .key-card .card {
+  border-color: #a66b11;
+  background: #fff2bc;
+  box-shadow:
+    0 0 0 1px #e6ac39,
+    0 2px 2px #56350830;
+  transform: translateY(-1px);
+}
+.rankings .kicker-card .card {
+  opacity: 0.66;
+  filter: saturate(0.5);
+}
+.rankings .cards {
+  gap: 4px;
+}
+.rankings li[aria-current='true'] {
+  background: #45896120;
+  color: var(--green);
+  box-shadow: inset 3px 0 var(--green);
+  padding-left: 7px;
+}
+.rankings.detailed li {
+  flex-wrap: wrap;
+  padding: 11px 0;
+  gap: 4px;
+}
+.rankings.detailed .card {
+  width: 25px;
+  height: 36px;
+  font-size: 13px;
+}
+.sheet .rankings.detailed p {
+  width: 100%;
+  font-size: 0.91rem;
+  margin: 3px 0 0;
+}
+.side-panel .between {
+  position: sticky;
+  top: -14px;
+  background: var(--paper);
+  z-index: 2;
+}
+.side-panel {
+  overscroll-behavior: contain;
+}
+@media (min-width: 1280px) {
+  .both-pinned .chat-panel {
+    order: -1;
+    align-self: flex-end;
+    margin: 0 16px 4px 0;
+    width: clamp(236px, 19vw, 315px);
+    height: clamp(310px, 55svh, 560px);
+    padding: 12px;
+  }
+  .both-pinned #hand-guide {
+    width: 302px;
+    margin-left: 16px;
+    padding-inline: 12px;
+  }
+  .both-pinned .side-panel h2 {
+    font-size: 1.3rem;
+  }
+  .both-pinned .chat-panel .between {
+    gap: 2px;
+  }
+  .both-pinned .chat-panel .icon {
+    font-size: 0.94rem;
+  }
+  .both-pinned .caption {
+    font-size: 0.9rem;
+    gap: 10px;
+  }
+}
+@media (min-width: 840px) and (max-width: 1279px) {
+  .play-area:has(aside) {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) 292px;
+    column-gap: 14px;
+  }
+  .play-area .side-panel {
+    position: relative;
+    inset: auto;
+    margin: 10px 0 0;
+    width: 100%;
+    max-height: calc(100svh - 110px);
+    padding: 10px 12px;
+    grid-column: 2;
+    grid-row: 1;
+    box-shadow: 2px 3px var(--ink);
+  }
+  .side-panel .between {
+    top: -10px;
+  }
+  .game:has(+ aside) .felt {
+    width: min(100% - 105px, 940px);
+  }
+  .game:has(+ aside) .variant {
+    display: none;
+  }
+  .game:has(+ aside) .caption {
+    font-size: 0.88rem;
+    gap: 9px;
+  }
+  .play-area.both-pinned {
+    grid-template-rows: minmax(0, 1fr) clamp(214px, 34svh, 350px);
+  }
+  .both-pinned .game {
+    grid-column: 1;
+    grid-row: 1/3;
+    min-height: 600px;
+  }
+  .both-pinned .side-panel {
+    contain: size;
+    height: calc(100% - 12px);
+    min-height: 0;
+    max-height: none;
+  }
+  .both-pinned .chat-panel {
+    grid-row: 2;
+  }
+  .both-pinned .side-panel h2 {
+    font-size: 1.2rem;
+  }
+  .both-pinned .side-panel .between {
+    padding-top: 0;
+    margin: 0;
+  }
+  .both-pinned .rankings li {
+    padding: 4px 0;
+  }
+  .both-pinned .empty-chat {
+    flex-direction: row;
+  }
+}
+@media (min-width: 840px) and (max-width: 1059px) {
+  .game:has(+ aside) .plate {
+    min-width: 90px;
+    font-size: 0.85rem;
+  }
+  .game:has(+ aside) .caption {
+    justify-content: space-between;
+    gap: 3px;
+    font-size: 0.8rem;
+  }
+  .game:has(+ aside) .caption button {
+    position: static;
+  }
+  .game:has(+ aside) .board .card {
+    font-size: 1.03rem;
+  }
+  .game:has(+ aside) .center {
+    width: 70%;
+  }
+}
+@media (max-width: 839px) {
+  .play-area {
+    flex-direction: column;
+  }
+  .play-area .game {
+    flex: none;
+    min-height: calc(100svh - 100px);
+  }
+  .play-area:has(aside) .game {
+    min-height: 0;
+  }
+  .play-area .side-panel,
+  .play-area .chat-panel:focus-within {
+    position: relative;
+    inset: auto;
+    margin: 10px auto 0;
+    width: min(100%, 540px);
+    padding: 9px 13px;
+    height: 218px;
+    max-height: none;
+    box-shadow: 1px 2px var(--ink);
+  }
+  .play-area .side-panel .between {
+    top: -9px;
+    padding-top: 0;
+  }
+  .side-panel h2 {
+    font-size: 1.17rem;
+  }
+  .play-area .chat-panel {
+    order: 2;
+  }
+  .play-area #hand-guide {
+    height: auto;
+    max-height: none;
+    overflow: hidden;
+  }
+  #hand-guide > small,
+  #hand-guide > p {
+    display: none;
+  }
+  #hand-guide .rankings li > div {
+    position: relative;
+  }
+  #hand-guide .rankings {
+    display: flex;
+    gap: 8px;
+    overflow-x: auto;
+    scrollbar-width: thin;
+    scroll-snap-type: x proximity;
+    padding: 0 0 3px;
+    margin-top: 0;
+  }
+  #hand-guide .rankings li {
+    flex: none;
+    display: grid;
+    grid-template-columns: auto 1fr;
+    border: none;
+    border-radius: 5px;
+    padding: 5px 9px;
+    scroll-snap-align: center;
+    font-size: 0.85rem;
+    gap: 5px;
+  }
+  #hand-guide .rankings .cards {
+    grid-column: 1/3;
+  }
+  #hand-guide .rankings li:before {
+    margin-right: 1px;
+  }
+  .play-area .chat-panel:focus-within {
+    height: 260px;
+  }
+  .play-area .side-panel .rankings li {
+    padding: 6px 0;
+  }
+  .live-hand {
+    margin-top: -21px;
+    gap: 7px;
+  }
+  .live-hand b {
+    font-size: 1.02rem;
+  }
+  .move-hint {
+    font-size: 0.86rem;
+  }
+  .game:has(.live-hand) .stage {
+    padding-bottom: 72px;
+    min-height: 475px;
+  }
+  .game:has(.quick-bets) .stage {
+    min-height: 427px;
+  }
+}
+@media (max-height: 780px) and (min-width: 840px) {
+  .game:has(.live-hand) .stage {
+    padding: 66px 0 73px;
+    min-height: 459px;
+  }
+  .game:has(.live-hand) .felt {
+    min-height: 320px;
+  }
+  .game:has(.quick-bets) .stage {
+    min-height: 425px;
+  }
+  .game:has(.quick-bets) .felt {
+    min-height: 300px;
+  }
+  .game:has(.quick-bets) .center {
+    gap: 5px;
+    top: 46%;
+    font-size: 0.9rem;
+  }
+  .game:has(.quick-bets) .board .card {
+    font-size: 1rem;
+  }
+  .game:has(.quick-bets) .you .pocket .card {
+    font-size: 1.12rem;
+  }
+}
+@media (max-width: 420px) {
+  .rules .tool-tabs button {
+    font-size: 0.82rem;
+  }
+  .rankings.detailed .card {
+    width: 19px;
+    height: 30px;
+    font-size: 11px;
+  }
+  .rankings.detailed li {
+    font-size: 0.88rem;
+  }
+  .learn-start {
+    font-size: 0.93rem;
+  }
+}

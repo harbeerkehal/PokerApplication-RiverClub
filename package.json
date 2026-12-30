@@ -1,0 +1,32 @@
+{
+  "name": "river-club-poker",
+  "description": "Multiplayer Texas Hold'em with private rooms, tournaments, bot practice and hand replays.",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22.13.0"
+  },
+  "scripts": {
+    "test": "node --test tests/poker.test.mjs tests/bots.test.mjs",
+    "test:integration": "node tests/rooms.mjs && node tests/accounts.mjs && node tests/groups.mjs && node tests/practice.mjs && node tests/tournament.mjs && node tests/relay.mjs",
+    "check": "node standalone/cloudflare.mjs check",
+    "preview": "node standalone/cloudflare.mjs preview",
+    "deploy": "node standalone/cloudflare.mjs deploy",
+    "dev": "node standalone/cloudflare.mjs preview",
+    "build": "node standalone/cloudflare.mjs build",
+    "predeploy": "npm test"
+  },
+  "dependencies": {
+    "@noble/hashes": "2.5.1",
+    "lucide-react": "1.31.0",
+    "react": "19.2.6",
+    "react-dom": "19.2.6"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "6.0.2",
+    "vite": "8.0.13",
+    "wrangler": "4.92.0",
+    "ws": "8.18.0"
+  }
+}
