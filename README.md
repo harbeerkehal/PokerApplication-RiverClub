@@ -2,6 +2,8 @@
 
 River Club is a browser-based Texas Hold’em game for two to nine players. Start a table, send friends the six-character room code and deal. Guests can play without an account. All games use play chips.
 
+Live Host Link: https://river-club-poker.friday-felt.workers.dev/
+
 ## At the table
 
 - **Host a game.** Set stacks, blinds, time limits and seats. Run a tournament with increasing blinds, eliminations and final standings.
